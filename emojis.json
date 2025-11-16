@@ -1,0 +1,20 @@
+{
+  "static": {
+    "ban": "https://cdn.discordapp.com/emojis/1439753260234838097.png",
+    "play": "https://cdn.discordapp.com/emojis/1439753263154204794.png",
+    "refresh_cw": "https://cdn.discordapp.com/emojis/1439753265213345822.png",
+    "scroll_text": "https://cdn.discordapp.com/emojis/1439753267692179657.png",
+    "scroll": "https://cdn.discordapp.com/emojis/1439753270225539082.png",
+    "server_cog": "https://cdn.discordapp.com/emojis/1439753274184958034.png",
+    "server": "https://cdn.discordapp.com/emojis/1439753276966047874.png",
+    "settings": "https://cdn.discordapp.com/emojis/1439753279767711915.png",
+    "square": "https://cdn.discordapp.com/emojis/1439753282972291265.png",
+    "triangle_alert": "https://cdn.discordapp.com/emojis/1439753286902087735.png",
+    "user_minus": "https://cdn.discordapp.com/emojis/1439753290089893948.png",
+    "user_plus": "https://cdn.discordapp.com/emojis/1439753292904267998.png",
+    "user_round_minus": "https://cdn.discordapp.com/emojis/1439753295576039585.png",
+    "user_round_plus": "https://cdn.discordapp.com/emojis/1439753298394746904.png",
+    "user": "https://cdn.discordapp.com/emojis/1439753301347274783.png"
+  },
+  "animated": {}
+}
